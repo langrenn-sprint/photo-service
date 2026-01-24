@@ -125,9 +125,7 @@ async def test_get_all_albums(http_service: Any) -> None:
 
 @pytest.mark.contract
 @pytest.mark.asyncio
-async def test_get_album_by_id(
-    http_service: Any, album: dict
-) -> None:
+async def test_get_album_by_id(http_service: Any, album: dict) -> None:
     """Should return OK and an album as json."""
     url = f"{http_service}/albums"
 
