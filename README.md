@@ -32,18 +32,10 @@ Layers:
 
 To run the service locally, you need to supply a set of environment variables. A simple way to solve this is to supply a .env file in the root directory.
 
-A minimal .env:
+Copy [`.env.example`](.env.example) to `.env` and fill in the secrets. `.env` is not in git: never commit real secrets.
 
 ```Zsh
-JWT_SECRET=secret
-JWT_EXP_DELTA_SECONDS=3600
-ADMIN_USERNAME=admin
-ADMIN_PASSWORD=password
-USERS_HOST_SERVER=localhost
-USERS_HOST_PORT=8086
-DB_USER=photo-service
-DB_PASSWORD=password
-LOGGING_LEVEL=DEBUG
+cp .env.example .env && chmod 600 .env
 ```
 
 ## Requirement for development

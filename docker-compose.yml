@@ -18,7 +18,7 @@ services:
       - DB_PORT=27017
       - DB_USER=${DB_USER}
       - DB_PASSWORD=${DB_PASSWORD}
-      - LOGGING_LEVEL=${LOGGING_LEVEL}
+      - LOGGING_LEVEL=${LOGGING_LEVEL:-INFO}
     depends_on:
       - user-service
       - mongodb
@@ -28,7 +28,7 @@ services:
       - 8000
     environment:
       - JWT_SECRET=${JWT_SECRET}
-      - JWT_EXP_DELTA_SECONDS=${JWT_EXP_DELTA_SECONDS}
+      - JWT_EXP_DELTA_SECONDS=${JWT_EXP_DELTA_SECONDS:-3600}
       - ADMIN_USERNAME=${ADMIN_USERNAME}
       - ADMIN_PASSWORD=${ADMIN_PASSWORD}
       - DB_HOST=mongodb
